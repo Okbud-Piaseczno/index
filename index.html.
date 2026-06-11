@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OKBUD Piaseczno Warszawa - Remonty, Hydraulika, Hydroizolacje</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; line-height: 1.6; }
+        header { background: #023047; color: white; padding: 40px 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 2.5em; color: #ffb703; }
+        .btn { display: inline-block; background: #ffb703; color: #023047; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; margin-top: 20px; font-size: 1.2em; }
+        .container { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+        .service-box { border: 1px solid #ccc; padding: 20px; border-radius: 5px; background: #f9f9f9; }
+        .service-box h3 { color: #023047; margin-top: 0; }
+        footer { background: #333; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>OKBUD Piaseczno - Warszawa</h1>
+    <p>Kompleksowe Usługi Budowlane, Remontowe i Hydrauliczne</p>
+    <a href="tel:+48735674744" class="btn">📞 Zadzwoń: +48 735 674 744</a>
+</header>
+
+<div class="container">
+    <h2>O nas</h2>
+    <p>Firma OKBUD oferuje profesjonalne usługi na terenie Piaseczna, Warszawy i okolic. Gwarantujemy terminowość, solidność oraz konkurencyjne ceny.</p>
+    
+    <h2>Nasza Oferta</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Budownictwo & Remonty</h3>
+            <p>Prace budowlane, wykończenia wnętrz, malowanie, szpachlowanie, glazura, zabudowy G-K.</p>
+        </div>
+        <div class="service-box">
+            <h3>Usługi Hydrauliczne</h3>
+            <p>Montaż instalacji wodno-kanalizacyjnych, białego montażu oraz szybkie usuwanie awarii.</p>
+        </div>
+        <div class="service-box">
+            <h3>Hydroizolacje</h3>
+            <p>Zabezpieczenia przeciwwilgociowe fundamentów, tarasów, balkonów i piwnic.</p>
+        </div>
+        <div class="service-box">
+            <h3>Mała Wywrotka 3,5t</h3>
+            <p>Transport materiałów budowlanych i kruszyw. Idealna w ciasną zabudowę miejską.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>📍 Obszar działania: Piaseczno, Warszawa i okolice</p>
+    <p>📞 Kontakt: +48 735 674 744 | Poniedziałek - Sobota</p>
+</footer>
+
+</body>
+</html>
